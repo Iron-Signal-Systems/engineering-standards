@@ -981,3 +981,7 @@ They must not turn examples into frameworks, preferences into mandates, automati
 The agent's job is to help produce software whose behavior can be understood, tested, secured, operated, maintained, and independently verified.
 
 When there is a choice between appearing sophisticated and remaining understandable, choose understandable.
+
+## Mandatory documentation and retirement gate
+
+Follow [DOCUMENTATION.md](DOCUMENTATION.md) for every material change. Read and update the affected data dictionary, lineage, hash/map inventory, flow, dependencies, resource and acceptance evidence in the same change. Remove the superseded implementation and obsolete options/tests; retain alternatives only for a documented current requirement. Do not declare work complete while applicable documentation or cleanup is outstanding. Do not claim a reachability scan proves all unused code has been found.

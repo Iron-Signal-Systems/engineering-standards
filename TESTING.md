@@ -1050,3 +1050,7 @@ ISS testing should make it possible to say:
 That is the standard.
 
 Trust should be something a user can inspect and verify, not something a vendor asks them to accept.
+
+## Documentation and retirement acceptance
+
+Review the affected [engineering artifacts and retirement requirements](DOCUMENTATION.md) as part of acceptance. Verify documentation against code and schema, test the supported replacement and recovery paths, and confirm obsolete alternatives have been removed or justified. Missing applicable evidence blocks completion; build/CI success alone does not establish operational acceptance.

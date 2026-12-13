@@ -975,3 +975,7 @@ Good implementation is not the code with the most abstractions, the fewest lines
 Good implementation makes the intended behavior clear, keeps authority and failure visible, fits the platform it runs on, can be tested meaningfully, and remains understandable when someone has to diagnose it years later.
 
 Code should earn trust by making its behavior understandable.
+
+## Documentation and code lifecycle
+
+The [documentation and retirement requirements](DOCUMENTATION.md) are mandatory engineering completion criteria. Code changes and the corresponding engineering artifacts are one deliverable. Remove obsolete paths as part of replacement, preserving supported behavior and regression/recovery evidence.

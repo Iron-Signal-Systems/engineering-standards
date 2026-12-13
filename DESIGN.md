@@ -714,3 +714,7 @@ Good architecture is not the architecture with the most layers, interfaces, serv
 Good architecture makes the system easier to understand, operate, test, secure, recover, and change.
 
 Every layer should earn its place.
+
+## Design artifacts
+
+Before implementation, establish the applicable [data dictionary, lineage, hash/map inventory, flowcharts, function/dependency and ownership maps](DOCUMENTATION.md). Maintain these alongside actual implementation. Identify obsolete paths and required recovery boundaries before completing a replacement.
