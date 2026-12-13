@@ -32,3 +32,7 @@ If an old path is genuinely needed for compatibility, migration, recovery or a b
 For each material change, the reviewer must verify that affected documentation and code agree, source and persisted data are traceable, every added operation has a purpose, retired paths have been removed or explicitly justified, and existing acceptance/recovery tests still exercise the supported implementation. An unresolved discrepancy, missing applicable artifact or unjustified retained alternative blocks implementation completion and release. CI should validate mechanical checks where practical; a passing mechanical check is not a substitute for engineering review or physical acceptance.
 
 Apply these requirements to the actual platform and project; they mandate evidence and discipline, not a universal architecture, tooling dependency or documentation format.
+
+## Inline source documentation gate
+
+The source-level readability requirement in ENGINEERING.md applies alongside these artifacts. Reviewers must check that changed code explains non-obvious behavior and security, data, lifecycle and failure boundaries in place, with relevant official references where applicable. Stale comments and retired-only documentation must be corrected or removed in the same change. A junior engineer or independent security reviewer must be able to follow the supported implementation without relying on undocumented historical discussions. Use judgment rather than line-count or comment-density targets.
