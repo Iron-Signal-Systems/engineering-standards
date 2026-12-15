@@ -459,3 +459,7 @@ This repository and its example and reference code are licensed under the [BSD 3
 Adoption of the Iron Signal Systems Engineering Standards does not require an adopting project to use the BSD 3-Clause License.
 
 Each project retains its own licensing decisions.
+
+## Engineering documentation and retirement
+
+The mandatory [Engineering documentation and implementation retirement standard](DOCUMENTATION.md) is part of this common standard. Documentation and obsolete-code removal are completion and release requirements, not later backlog items.

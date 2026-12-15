@@ -518,6 +518,18 @@ An optimization that cannot be shown to improve the meaningful workload deserves
 
 ---
 
+## Source Must Be Understandable by Junior Engineers and Security Reviewers
+
+Every ISS implementation must be readable at the source level by a junior developer with basic programming knowledge and by a security reviewer unfamiliar with the project. Architecture documents are supporting context, not a prerequisite for understanding a function's purpose or authority.
+
+Use descriptive names and focused comments together. For each nontrivial function or method, explain its purpose, inputs and outputs, required preconditions, relevant side effects and failure behavior. For package/module entry points, explain the responsibility and data flow. For important structures, fields, maps, caches, constants and bounds, document meaning, units, identity, ownership and lifetime where not obvious. Explain algorithms and non-obvious branches at the point of use.
+
+At trust, privilege, cryptographic, concurrency, transaction, persistence and deletion boundaries, explain what is verified, what authority is required, when state becomes durable, what happens on error or restart, and why the ordering or limit matters. Cite applicable official API, protocol, platform or standard documentation inline near the behavior it supports; identify the relevant API or section and version where important. Do not fabricate citations or explain away unverified assumptions.
+
+This applies to production code, deployment and maintenance scripts, SQL, and nontrivial tests. Tests explain the requirement or failure case they protect. Reviewers must be able to trace data and decisions through the actual code without reconstructing undocumented intent. Do not comment obvious syntax, create boilerplate, or hide unclear code behind extensive prose.
+
+Refactor existing code when its design is sound; replace it when a clean implementation is simpler, safer or more correct. In either case, remove obsolete code, comments, configuration and dependencies in the same change. Source comments and design artifacts are mandatory completion criteria, not deferred documentation work.
+
 ## Comments Explain Why
 
 Comments should explain information that is not obvious from the code.
@@ -975,3 +987,7 @@ Good implementation is not the code with the most abstractions, the fewest lines
 Good implementation makes the intended behavior clear, keeps authority and failure visible, fits the platform it runs on, can be tested meaningfully, and remains understandable when someone has to diagnose it years later.
 
 Code should earn trust by making its behavior understandable.
+
+## Documentation and code lifecycle
+
+The [documentation and retirement requirements](DOCUMENTATION.md) are mandatory engineering completion criteria. Code changes and the corresponding engineering artifacts are one deliverable. Remove obsolete paths as part of replacement, preserving supported behavior and regression/recovery evidence.
